@@ -1,0 +1,47 @@
+[
+  {
+    "id": "2026-12-26-the-tich-tap",
+    "ngay": "2026-12-26",
+    "muc": "fitness",
+    "loai": "Khoa học",
+    "tieuDe": "Tăng gấp đôi số hiệp chưa chắc giúp lên cơ nhiều hơn",
+    "noiDung": "Một thử nghiệm năm 2026 theo dõi 25 người đã quen tập tạ trong 8 tuần. Mỗi người tập một chân với khối lượng tăng thêm 20% so với thói quen, chân kia tăng thêm 120%. Chân tập nhiều hơn không lên cơ nhiều hơn, nhưng cũng không kém đi. Nghiên cứu nhỏ, chỉ đo cơ đùi trước ở người 18 đến 35 tuổi.",
+    "apDung": "Nếu bạn đang tập đều, hãy tăng số hiệp từng chút một thay vì tăng gấp đôi.",
+    "nguon": [
+      {
+        "ten": "PubMed, tóm tắt nghiên cứu trên Journal of Applied Physiology, 8/2026",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/42461790/"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-26-kiem-tra-phong-tap",
+    "ngay": "2026-12-26",
+    "muc": "fitness",
+    "loai": "Fitness Việt Nam",
+    "tieuDe": "Hưng Yên kiểm tra 6 phòng tập: nhìn gì khi chọn chỗ tập",
+    "noiDung": "Ngày 9 và 10/12/2026, công an phường Mỹ Hào kiểm tra giấy phép, bằng cấp huấn luyện viên và phòng cháy của 6 cơ sở. Phần lớn đạt yêu cầu. Một số nơi bị nhắc vì xếp máy chưa hợp lý, lối đi hẹp hoặc hồ sơ phòng cháy đã cũ.",
+    "apDung": "Khi đi xem phòng tập, bạn hỏi bằng cấp của huấn luyện viên, rồi nhìn lối đi, bình chữa cháy và lối thoát hiểm.",
+    "nguon": [
+      {
+        "ten": "CafeF, 11/12/2026",
+        "link": "https://cafef.vn/cong-an-kiem-tra-dot-xuat-6-phong-tap-gym-fitness-yoga-188261211192420602.chn"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-26-noi-thay-vi-go",
+    "ngay": "2026-12-26",
+    "muc": "ai",
+    "loai": "Bài học AI",
+    "tieuDe": "Nói với AI thay vì gõ, bản miễn phí cũng dùng được",
+    "noiDung": "Trong tháng 12/2026, ứng dụng Claude thêm nhập bằng giọng nói cho mọi gói, kể cả miễn phí. ChatGPT cũng nâng cấp giọng nói, gồm cả người dùng miễn phí. Riêng chia sẻ màn hình khi nói chuyện với ChatGPT thì cần gói trả phí và ứng dụng điện thoại.",
+    "apDung": "Thử đọc một tin nhắn dài, rồi nói thêm: \"Viết ngắn lại, giọng thân thiện hơn.\" Đọc lại trước khi gửi, và đừng nói thông tin riêng của người khác.",
+    "nguon": [
+      {
+        "ten": "The Smart Stack, 24/12/2026",
+        "link": "https://carenglasser.substack.com/p/whats-new-in-ai-this-week-your-voice"
+      }
+    ]
+  }
+]

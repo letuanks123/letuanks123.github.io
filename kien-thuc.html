@@ -3,19 +3,25 @@
 <head>
 <meta charset="utf-8">
 <title>Kiến thức tập luyện, Lê Tuấn</title>
-<meta name="claude:search" content="Trang kiến thức tập luyện của Lê Tuấn: 10 video hướng dẫn kỹ thuật trên YouTube (squat, deadlift, đẩy ngực, SkiErg, chèo máy, tạ ấm, mobility) và 7 câu hỏi hay gặp có nguồn. Nền đen, khối vàng.">
+<meta name="claude:search" content="Trang kiến thức tập luyện của Lê Tuấn: tin fitness và nghiên cứu cập nhật hằng ngày, 10 video hướng dẫn kỹ thuật trên YouTube (squat, deadlift, đẩy ngực, SkiErg, chèo máy, tạ ấm, mobility) và 7 câu hỏi hay gặp có nguồn. Nền đen, khối vàng.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Video kỹ thuật và câu trả lời ngắn về giảm cân, tăng cơ, tập khi ít thời gian và mobility.">
 <meta name="theme-color" content="#0b0b0b">
 <link rel="stylesheet" href="kieu.css">
 </head>
 <body class="ga">
-<header class="dau"><a href="index.html">Lê Tuấn</a><nav aria-label="Các phần của trang"><a class="an" href="#video">Video</a><a class="an" href="#cau-hoi">Câu hỏi</a><a href="giao-an.html">Giáo án</a><a href="hyrox.html">HYROX</a><a class="an" href="index.html">Trang chính</a></nav></header>
+<header class="dau"><a href="index.html">Lê Tuấn</a><nav aria-label="Các phần của trang"><a class="an" href="#tin-moi">Tin mới</a><a class="an" href="#video">Video</a><a class="an" href="#cau-hoi">Câu hỏi</a><a href="giao-an.html">Giáo án</a><a href="hyrox.html">HYROX</a><a href="ai-learning.html">AI learning</a><a class="an" href="index.html">Trang chính</a></nav></header>
 <main>
-<section class="dai" id="video">
+<section class="dai" id="tin-moi">
   <h1>Kiến thức</h1>
-  <p>Video kỹ thuật cho các bài có trong giáo án, và câu trả lời ngắn cho những câu người tập hay hỏi.</p>
-  <h2 style="margin-top:44px">Video của mình</h2>
+  <p>Tin fitness và nghiên cứu mới, video kỹ thuật, và câu trả lời ngắn cho những câu người tập hay hỏi.</p>
+  <h2 style="margin-top:44px">Tin mới</h2>
+  <p class="tin-ghi">Tin do AI tổng hợp tự động từ nguồn ghi bên dưới mỗi bài, không thay cho lời khuyên của bác sĩ. Có gì chưa đúng, bạn nhắn mình để sửa.</p>
+  <div data-muc="fitness">Đang tải tin.</div>
+</section>
+
+<section class="dai khach" id="video">
+  <h2>Video của mình</h2>
   <p id="cua-tuan-loi">Loạt đầu tiên là giảm cân sau chấn thương, sắp lên.</p>
   <ul class="video" id="cua-tuan"></ul>
   <h2 style="margin-top:56px">Video nên xem</h2>
@@ -58,6 +64,7 @@ if (VIDEO.length) {
   }));
 } else document.getElementById("cua-tuan").hidden = true;
 </script>
+<script src="tin.js"></script>
 <script src="chuyen-dong.js"></script>
 </body>
 </html>
