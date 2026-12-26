@@ -1,5 +1,54 @@
 [
   {
+    "id": "2026-12-26-hyrox-ha-noi",
+    "ngay": "2026-12-26",
+    "muc": "fitness",
+    "loai": "Fitness Việt Nam",
+    "tieuDe": "HYROX lần đầu đến Việt Nam: Hà Nội, 6 và 7/3/2027",
+    "noiDung": "Giải diễn ra tại Trung tâm Triển lãm Việt Nam, Đông Anh. Người thi chạy 8 lượt, mỗi lượt 1 km. Sau mỗi lượt chạy là một trạm sức mạnh, như đẩy xe trượt, chèo máy hay ném bóng vào tường. Bạn có thể thi một mình, theo cặp hoặc đội bốn người. Vé đã mở bán từ 22/10/2026.",
+    "apDung": "Muốn làm quen, bạn thử chạy nhẹ 1 km rồi bước chùng chân 20 mét, lặp lại 2 vòng. Có bệnh nền hoặc đang đau thì hỏi bác sĩ trước.",
+    "nguon": [
+      {
+        "ten": "Báo Văn Hóa, 29/10/2026",
+        "link": "https://baovanhoa.vn/aia-hyrox-hanoi-2027-giai-dau-hyrox-chinh-thuc-dau-tien-tai-viet-nam-280097.html"
+      },
+      {
+        "ten": "VTV, 8/12/2026",
+        "link": "https://vtv.vn/aia-viet-nam-dong-hanh-cung-hyrox-viet-nam-lan-toa-tinh-than-song-khoe-va-but-pha-gioi-han-100261208145118701.htm"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-26-tap-deu-ngu-lien-giac",
+    "ngay": "2026-12-26",
+    "muc": "fitness",
+    "loai": "Khoa học",
+    "tieuDe": "Người từ 60 tuổi tập 3 buổi mỗi tuần, đêm ít thức giấc hơn",
+    "noiDung": "Một thử nghiệm năm 2026 theo dõi 32 người từ 60 tuổi trong 16 tuần. Nhóm tập phối hợp nhiều dạng bài 3 buổi mỗi tuần. So với nhóm không tập, họ thức giữa đêm ít hơn trung bình khoảng 34 phút. Nghiên cứu nhỏ, đa số là nữ, nên mức giảm thật có thể khác nhiều.",
+    "apDung": "Nếu nhà có người lớn tuổi, hãy rủ họ tập nhẹ, đều vài buổi mỗi tuần. Mất ngủ kéo dài hoặc có bệnh nền thì hỏi bác sĩ trước.",
+    "nguon": [
+      {
+        "ten": "Brazilian Journal of Physical Therapy, 30/5/2026",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13241930/"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-26-gemini-windows",
+    "ngay": "2026-12-26",
+    "muc": "ai",
+    "loai": "Tin AI",
+    "tieuDe": "Gemini trên Windows: bấm Alt+G để hỏi ngay khi đang làm việc",
+    "noiDung": "Ngày 15/12/2026, Google thêm khung chat nhỏ cho ứng dụng Gemini trên Windows. Khung này nổi trên phần mềm bạn đang mở, để hỏi nhanh, tóm tắt hoặc soạn câu trả lời. Bạn cũng có thể chia sẻ một cửa sổ để Gemini xem và hướng dẫn. Google nói hai tính năng đang được mở dần cho mọi người dùng trên toàn cầu.",
+    "apDung": "Mở một bảng tính, chia sẻ cửa sổ đó và hỏi: \"Chỉ tôi cách tính tổng cột này.\" Nhớ đóng thông tin riêng trước khi chia sẻ.",
+    "nguon": [
+      {
+        "ten": "Google, ghi chú cập nhật Gemini, 15/12/2026",
+        "link": "https://gemini.google/release-notes/"
+      }
+    ]
+  },
+  {
     "id": "2026-12-26-the-tich-tap",
     "ngay": "2026-12-26",
     "muc": "fitness",
